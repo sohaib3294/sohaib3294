@@ -31,3 +31,9 @@ Manual Testing · Test Cases · Bug Reporting · SDLC/STLC · Automation (learni
 
 ## 📫 Contact
 sohaib3294@gmail.com · Lahore, Pakistan
+
+
+## 🏅 Certifications
+- **IT Specialist – JavaScript** — Certiport / Pearson (Dec 2025) · [Verify on Credly](https://www.credly.com/badges/90c4964f-30aa-47d6-b8ea-cfd98c7d2d7b)
+- **MERN Stack Developer** — NAVTTC via TecPhantom
+- **SQA Trainee** — Qalam (Aug 2026 – Feb 2027)
